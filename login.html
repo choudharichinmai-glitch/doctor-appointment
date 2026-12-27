@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CarePlus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">+</span>
+            <span>CarePlus</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="database.html">Records</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="container">
+            <p class="eyebrow">Welcome back</p>
+            <h1>Sign in to CarePlus</h1>
+            <p class="lead">Use the demo account to start booking your appointment.</p>
+
+            <form id="login-form" action="/login" method="POST">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input id="username" name="username" type="text" autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" autocomplete="current-password" required>
+                </div>
+                <button class="form-submit" type="submit">Sign in securely</button>
+            </form>
+
+            <p id="login-message" class="notice hidden" role="alert"></p>
+            <p class="demo-note"><strong>Demo account:</strong> admin / admin123</p>
+            <a class="back-link" href="index.html">← Back to home</a>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Details | CarePlus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">+</span>
+            <span>CarePlus</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="database.html">Records</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="container">
+            <p class="eyebrow">Step 1 of 2</p>
+            <h1>Your details</h1>
+            <p class="lead">Tell us who the appointment is for.</p>
+
+            <form id="patient-form" action="/patient" method="POST">
+                <div class="form-group">
+                    <label for="patient-name">Full name</label>
+                    <input id="patient-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="patient-place">City / Place</label>
+                    <input id="patient-place" name="place" type="text" autocomplete="address-level2" required>
+                </div>
+                <div class="form-group">
+                    <label for="patient-mobile">Mobile number</label>
+                    <input id="patient-mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" required>
+                </div>
+                <button class="form-submit" type="submit">Continue to doctors</button>
+            </form>
+
+            <p id="patient-message" class="notice hidden" role="alert"></p>
+            <a class="back-link" href="login.html">← Back to login</a>
+        </section>
+    </main>
+
+</body>
+</html>

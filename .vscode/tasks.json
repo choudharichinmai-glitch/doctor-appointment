@@ -1,0 +1,53 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Doctor Appointment Website",
+			"type": "shell",
+			"command": "java",
+			"args": [
+				"-cp",
+				"\".;sqlite-jdbc-3.55.0.0.jar\"",
+				"Main"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Doctor Appointment Website Fixed",
+			"type": "shell",
+			"command": "java",
+			"args": [
+				"-cp",
+				"\".;sqlite-jdbc-3.55.0.0.jar\"",
+				"Main"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Doctor Appointment Website Single Quote",
+			"type": "shell",
+			"command": "java",
+			"args": [
+				"-cp",
+				"'.;sqlite-jdbc-3.55.0.0.jar'",
+				"Main"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Doctor Appointment Website Final",
+			"type": "shell",
+			"command": "java",
+			"args": [
+				"-cp",
+				"'.;sqlite-jdbc-3.55.0.0.jar'",
+				"Main"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

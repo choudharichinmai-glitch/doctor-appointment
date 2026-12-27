@@ -1,0 +1,5 @@
+*.class
+*.log
+.env
+appointments.db
+data/patients.txt
