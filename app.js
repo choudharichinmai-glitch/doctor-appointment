@@ -63,9 +63,10 @@ function setupLogin() {
     const message = document.querySelector("#login-message");
     form.addEventListener("submit", (event) => {
         event.preventDefault();
-        const data = new FormData(form);
+        const username = document.querySelector("#username").value.trim();
+        const password = document.querySelector("#password").value;
 
-        if (data.get("username") !== "admin" || data.get("password") !== "admin123") {
+        if (username !== "admin" || password !== "admin123") {
             showMessage(message, "The username or password is incorrect.");
             return;
         }
