@@ -41,6 +41,16 @@ body::before {
     content: "";
 }
 
+.demo-banner {
+    margin: 0;
+    padding: 10px 28px;
+    background: var(--navy);
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
 a {
     color: inherit;
 }

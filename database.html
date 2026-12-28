@@ -25,10 +25,16 @@
             <h1>Appointment records</h1>
             <p class="lead">Review the patient and appointment details saved on this device.</p>
 
-            {{DATABASE_CONTENT}}
+            <div class="records-toolbar">
+                <p id="record-count">0 appointments</p>
+                <button id="clear-records" class="button-secondary" type="button">Clear records</button>
+            </div>
+            <p id="empty-records" class="notice">No appointments have been booked yet.</p>
+            <div id="records" class="records-grid"></div>
             <a class="back-link" href="index.html">← Back to home</a>
         </section>
     </main>
 
+    <script src="app.js"></script>
 </body>
 </html>

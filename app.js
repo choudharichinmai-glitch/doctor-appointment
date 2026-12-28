@@ -1,8 +1,38 @@
 const storageKeys = {
     patient: "careplus-patient",
     appointments: "careplus-appointments",
-    session: "careplus-session"
+    session: "careplus-session",
+    demoStartedAt: "careplus-demo-started-at"
 };
+
+const demoDurationMs = 12 * 24 * 60 * 60 * 1000;
+
+function setupDemoPeriod() {
+    const now = Date.now();
+    let startedAt = Number(localStorage.getItem(storageKeys.demoStartedAt));
+
+    if (!Number.isFinite(startedAt) || startedAt <= 0) {
+        startedAt = now;
+        localStorage.setItem(storageKeys.demoStartedAt, String(startedAt));
+    }
+
+    const remainingMs = demoDurationMs - (now - startedAt);
+    const remainingDays = Math.max(0, Math.ceil(remainingMs / (24 * 60 * 60 * 1000)));
+    const main = document.querySelector("main");
+    const banner = document.createElement("p");
+    banner.className = "demo-banner";
+
+    if (remainingMs <= 0) {
+        banner.textContent = "This 12-day demo period has ended.";
+        document.querySelectorAll("form button, form input, form select").forEach((element) => {
+            element.disabled = true;
+        });
+    } else {
+        banner.textContent = `Demo period: ${remainingDays} day${remainingDays === 1 ? "" : "s"} remaining.`;
+    }
+
+    main.prepend(banner);
+}
 
 function showMessage(element, message, type = "error") {
     element.textContent = message;
@@ -181,3 +211,4 @@ setupLogin();
 setupPatient();
 setupAppointment();
 setupRecords();
+setupDemoPeriod();

@@ -25,16 +25,38 @@
             <p class="lead">Select an experienced specialist and a convenient appointment time.</p>
 
             <div class="doctor-grid">
-                {{DOCTOR_CARDS}}
+                <article class="doctor-card">
+                    <span class="doctor-avatar">AS</span>
+                    <h2>Dr. Ananya Sharma</h2>
+                    <p>Cardiology</p>
+                </article>
+                <article class="doctor-card">
+                    <span class="doctor-avatar">RK</span>
+                    <h2>Dr. Rohan Kapoor</h2>
+                    <p>Dermatology</p>
+                </article>
+                <article class="doctor-card">
+                    <span class="doctor-avatar">PM</span>
+                    <h2>Dr. Priya Mehta</h2>
+                    <p>General Care</p>
+                </article>
+                <article class="doctor-card">
+                    <span class="doctor-avatar">VN</span>
+                    <h2>Dr. Vikram Nair</h2>
+                    <p>Dental Care</p>
+                </article>
             </div>
 
-            <form id="appointment-form" class="booking-form" action="/appointment" method="POST">
+            <form id="appointment-form" class="booking-form">
                 <h2>Appointment details</h2>
                 <div class="form-group">
                     <label for="doctor">Doctor</label>
                     <select id="doctor" name="doctor" required>
                         <option value="">Select a doctor</option>
-                        {{DOCTOR_OPTIONS}}
+                        <option>Dr. Ananya Sharma - Cardiology</option>
+                        <option>Dr. Rohan Kapoor - Dermatology</option>
+                        <option>Dr. Priya Mehta - General Care</option>
+                        <option>Dr. Vikram Nair - Dental Care</option>
                     </select>
                 </div>
                 <div class="form-row">
@@ -55,5 +77,6 @@
         </section>
     </main>
 
+    <script src="app.js"></script>
 </body>
 </html>
